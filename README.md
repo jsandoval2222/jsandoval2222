@@ -14,7 +14,7 @@ I am currently expanding my software development skills and seeking a Summer 202
 
 - **Northeastern Illinois University**
   - Bachelor of Science in Computer Science
-  - Expected Graduation: 2028
+  - Expected Graduation: 2027
 
 - **Triton College**
   - Associate in Science, 2021
